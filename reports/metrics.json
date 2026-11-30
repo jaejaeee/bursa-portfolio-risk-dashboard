@@ -1,0 +1,66 @@
+{
+  "period": "2021-11-30 to 2026-11-30",
+  "n_stocks": 10,
+  "years": 4.9,
+  "equal_weight_portfolio": {
+    "annual_return": 0.0476,
+    "annual_volatility": 0.1141,
+    "sharpe": 0.1542,
+    "max_drawdown": -0.1917,
+    "var_95_hist": 0.0106,
+    "var_99_hist": 0.0169,
+    "var_95_param": 0.0116,
+    "cvar_95": 0.0147,
+    "beta": 0.9481,
+    "var_95_monte_carlo": 0.0116
+  },
+  "klci_index": {
+    "annual_return": 0.0127,
+    "annual_volatility": 0.1049,
+    "sharpe": -0.1652,
+    "max_drawdown": -0.1657,
+    "var_95_hist": 0.0099,
+    "var_99_hist": 0.0149,
+    "var_95_param": 0.0108,
+    "cvar_95": 0.0143
+  },
+  "var_backtest": {
+    "days": 973,
+    "breaches": 52,
+    "breach_rate": 0.0534,
+    "expected_rate": 0.05,
+    "kupiec_p_value": 0.6259,
+    "model_ok_at_5pct": true
+  },
+  "max_sharpe_portfolio": {
+    "Maybank": 0.4732,
+    "Public Bank": 0.0208,
+    "CIMB": 0.2783,
+    "Tenaga Nasional": 0.0215,
+    "Axiata": 0.018,
+    "Petronas Chemicals": 0.0027,
+    "IOI Corp": 0.067,
+    "Maxis": 0.0134,
+    "IHH Healthcare": 0.1013,
+    "Nestle Malaysia": 0.004,
+    "return": 0.119,
+    "volatility": 0.1152,
+    "sharpe": 0.7729
+  },
+  "min_variance_portfolio": {
+    "Maybank": 0.3022,
+    "Public Bank": 0.0599,
+    "CIMB": 0.0371,
+    "Tenaga Nasional": 0.193,
+    "Axiata": 0.0041,
+    "Petronas Chemicals": 0.04,
+    "IOI Corp": 0.081,
+    "Maxis": 0.0299,
+    "IHH Healthcare": 0.1706,
+    "Nestle Malaysia": 0.0822,
+    "return": 0.0899,
+    "volatility": 0.0969,
+    "sharpe": 0.6183
+  },
+  "n_simulated_portfolios": 5000
+}
